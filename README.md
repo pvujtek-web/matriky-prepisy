@@ -20,6 +20,10 @@ Zápisy z 13 knih, které máme přepsané celé: Klimkovice a okolí, Těšín 
 | [Klimkovice – matrika oddaných 1784–1858](opava_bi_vi_7.tsv) | 1784–1858 | 534 | [archiv](https://digi.archives.cz/da/permalink?xid=be83ac36-f13c-102f-8255-0050568c0263) |
 | [Klimkovice – vojenské matriky a rejstřík narozených 1698–1838](opava_bi_vi_4.tsv) | 1785–1838 | 24 | [archiv](https://digi.archives.cz/da/) |
 
+## Licence
+
+Přepisy můžete volně používat a dál šířit pod licencí [CC BY 4.0](LICENSE): uveďte autora **pvujtek-web**, odkaz na toto úložiště a zda jste něco upravili. Licence se týká přepisů, ne originálů matrik a jejich snímků.
+
 ## Sloupce
 
 Soubory jsou tabulky oddělené tabulátorem. `snimek` je číslo snímku nebo strany v naší kopii knihy, `strana` je číslo strany v knize, `text_a_poznamky` obsahuje shrnutí, přepis nebo poznámku ke čtení.
